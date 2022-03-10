@@ -62,9 +62,11 @@ de un puerto la velocidad actual.
 
 ### Preguntas y resultados
 * ¿Generaste los retrasos de forma individual? ¿Qué harías si tuvieras que hacer 100 diferentes retrasos?
+
 Si, fue una manera bastante sencilla de poder lograr que las velocidades funcionaran correctamente, al generar los retrasos de forma individual y obtener el de 0.1 seg con el método que vimos en clase. El siguiente paso solo fue multiplicar esa velocidad por en numero de veces que se necesitara para poder obtener la velocidad deseada, por lo que solamente necesitaríamos seguir multiplicando esa velocidad base por cada uno de los 100 diferentes retrasos para obtener las diferentes velocidades requeridas. 
 
 * Menciona algún otro problema presentado y la forma de solucionarlo
+
 Uno de los problemas que se nos presento fue a la hora de hacer que los leds parpadearan a la velocidad en que se estaba realizando la cuenta, ya que para encender los leds estábamos ejecutando la instrucción en la parte de las velocidades, sin embargo esto no nos dejaba hacer parpadear los Leds ya que solamente tomaba el primer valor que utilizamos para hacer encender los Leds, la solución fue utilizar otra salida, en este caso modificamos el puerto C para no fuera solamente de entrada, sino que tuviéramos 2 pines como entradas para los push buttons y el resto del puerto como salida. De este modo logramos encender el Led y que parpadeara a la velocidad en la que la cuenta se estaba efectuando y logramos mantener prendido el led de la velocidad a la que iba.
 
 ## Video
