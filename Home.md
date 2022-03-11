@@ -42,25 +42,25 @@ de un puerto la velocidad actual.
 ![WhatsApp Image 2022-03-10 at 15 25 24](https://user-images.githubusercontent.com/99905630/157757406-ea577361-e9af-4bf5-85f6-c889ad7c9e06.jpeg)
 ![WhatsApp Image 2022-03-10 at 15 25 24 (1)](https://user-images.githubusercontent.com/99905630/157757576-c83b5131-ac90-4dfd-8fa5-99fadee82415.jpeg)
 
-### Resultados obtenidos en el osciloscopio
+## Resultados obtenidos en el osciloscopio
 # Medición de Velocidad 1, Vel = 0.1 seg
 ![TEK00005](https://user-images.githubusercontent.com/99905630/157759066-a337f11d-b0e6-41c0-bd52-ea73138ded6c.PNG)
 
-# Medición de Velocidad 2, Vel = 0.5 seg
+## Medición de Velocidad 2, Vel = 0.5 seg
 ![TEK00001](https://user-images.githubusercontent.com/99905630/157758966-519b4c23-2e8f-4f7e-b19f-60e6d114ef5f.PNG)
 
-# Medición de Velocidad 3, Vel = 1 seg
+## Medición de Velocidad 3, Vel = 1 seg
 ![TEK00000](https://user-images.githubusercontent.com/99905630/157759047-9e1db911-6275-4f37-8737-5daeb354fc78.PNG)
 
-# Medición de Velocidad 4, Vel = 5 seg
+## Medición de Velocidad 4, Vel = 5 seg
 ![TEK00002](https://user-images.githubusercontent.com/99905630/157758992-0be4ff69-a605-4f9c-93b0-37aa5497b38e.PNG)
 
-# Medición de Velocidad 5, Vel = 10 seg
+## Medición de Velocidad 5, Vel = 10 seg
 ![TEK00003](https://user-images.githubusercontent.com/99905630/157759020-2b3a7c79-843b-4fc9-a745-83f71c9f2d62.PNG)
 
 
 
-### Preguntas y resultados
+## Preguntas y resultados
 * ¿Generaste los retrasos de forma individual? ¿Qué harías si tuvieras que hacer 100 diferentes retrasos?
 
 Si, fue una manera bastante sencilla de poder lograr que las velocidades funcionaran correctamente, al generar los retrasos de forma individual y obtener el de 0.1 seg con el método que vimos en clase. El siguiente paso solo fue multiplicar esa velocidad por en numero de veces que se necesitara para poder obtener la velocidad deseada, por lo que solamente necesitaríamos seguir multiplicando esa velocidad base por cada uno de los 100 diferentes retrasos para obtener las diferentes velocidades requeridas. 
